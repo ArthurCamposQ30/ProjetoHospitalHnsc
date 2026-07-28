@@ -1,0 +1,23 @@
+package InterfacesHNSC.Recepcao;
+
+public enum PlanoDeSaude {
+    UNIMED,
+    SUS,
+    CASSI,
+    PARTICULAR,
+    GRATUITO,
+    IPSSM_PMMGM,
+    CAIXA_ECONOMICA,
+    FEDERAL,
+    FUNDACAO_LIBERTAS,
+    COPASS_SAUDE,
+    SIDERURGICA_ALTEROSA,
+    GRANJA_BRASÍLIA,
+    AMIL_ASSISTÊNCIA_MEDICA,
+    LABORATORIO_TEREZINHA,
+    NASSER,
+    NOTRE_DAME,
+    PROMED,
+    GOLDEN_CROSS,
+    IPSEMG;
+}
